@@ -1,0 +1,76 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #ffffff;
+  padding: 20px;
+}
+
+/* Marco exterior discontinuo */
+.contenedor {
+  border: 3px dashed black;
+  padding: 1px;
+  background-color: white;
+  border-radius: 5px;
+}
+
+/* Título */
+h1 {
+  text-align: left;
+  margin-bottom: 20px;
+}
+
+/* Tabla */
+table {
+  width: 100%;
+  height: 300px;
+  border-spacing: 4px;
+}
+
+/* Celdas */
+th, td {
+  border: 2px solid #333;
+  border-radius: 10px;
+  text-align: center;
+  padding: 10px 8px;
+}
+
+/* Cabecera */
+th {
+  background-color: #333;
+  color: white;
+}
+
+/* Colores de celdas */
+.estudiar {
+  background-color: #c3ffff;
+  color: rgb(0, 0, 0);
+}
+
+.clases {
+  background-color: #0325e2;
+  color: rgb(0, 0, 0);
+}
+
+.descansar {
+  background-color: #0325e2;
+  color: rgb(0, 0, 0);
+}
+
+/* SOLO "Estudiar" en Lunes, Miércoles y Viernes */
+td.estudiar:nth-child(2),
+td.estudiar:nth-child(4),
+td.estudiar:nth-child(6) {
+  background-color: #0325e2;
+  color: rgb(0, 0, 0);
+}
+
+/* Filas pares */
+tr:nth-child(even) {
+  background-color: #D6EEEE;
+}
+
+/* Hover sobre filas */
+tr:hover {
+  background-color: #D6EEEE;
+}
+
+
